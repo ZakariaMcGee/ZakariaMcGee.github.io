@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+header {
+    background-color: #f4f4f4;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid blue;
+}
+
+header h1 {
+    font-size: 20px;
+    color: blue;
+    margin-right: auto;
+}
+
+#theme-toggle {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#menu-btn {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    background-color: #f4f4f4;
+    width: 100%;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    border-bottom: 2px solid blue;
+}
+
+
+
+nav ul.active {
+    display: flex;
+}
+
+nav li {
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#home {
+    text-align: center;
+    background-color: #e9ecef;
+    padding: 50px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    margin-top: 10px;
+}
+
+#about {
+    text-align: center;
+}
+
+#about img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: blue;
+    color: white;
+}
+
+#project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#project-list div {
+    border: 1px solid black;
+    padding: 15px;
+    background-color: white;
+}
+
+#project-list img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    background-color: #eee;
+}
+
+#my-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: Arial, sans-serif;
+}
+
+#feedback {
+    text-align: center;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #353434;
+    color: white;
+}
+
+@media (min-width: 768px) {
+    #menu-btn {
+        display: none;
+    }
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        border: none;
+        gap: 20px;
+    }
+    #project-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    #project-list div {
+        flex: 1;
+        min-width: 250px;
+    }
+}
+
+body.dark-theme {
+    background-color: #1d1c1c;
+    color: #eee;
+}
+
+body.dark-theme header,
+body.dark-theme nav ul {
+    background-color: #2c2b2b;
+}
+
+body.dark-theme nav a {
+    color: #eee;
+}
+
+body.dark-theme #home {
+    background-color: #444343;
+}
+
+body.dark-theme #project-list div {
+    background-color: #333333;
+    border-color: #555555;
+}
+
+body.dark-theme th,
+body.dark-theme td {
+    border-color: #555555;
+}
+
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select {
+    background-color: #444444;
+    color: #f7f2f2;
+    border-color: #666666;
+}
+
+body.dark-theme footer {
+    background-color: #080808;
+}
